@@ -1,16 +1,77 @@
-# React + Vite
+# Reelax Frontend Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a submission for the Frontend Developer Intern assignment provided by Reelax.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React.js
+- Vite
+- Tailwind CSS
+- React Icons
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive UI
+- Component-based architecture
+- Form validation
+- Coupon and wallet logic
+- GST calculation
+- Interactive payment summary
+- Mobile-friendly layout
 
-## Expanding the ESLint configuration
+## Components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Navbar
+- Billing Form
+- Plan Summary
+- Payment Summary
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/himanshu1081/assignment.git
+```
+
+Move into the project directory:
+
+```bash
+cd assignment
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+## Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Repository
+
+GitHub Repository:  
+:contentReference[oaicite:0]{index=0}
+
+## Assignment Details
+
+The UI was developed according to the provided Figma design for the Reelax Frontend Developer Intern assignment.
+
+Figma Design:  
+https://www.figma.com/design/MKdNApMQd3YFkR1DgFaTwS/Assignment?node-id=0-3
+
+## Author
+
+Himanshu Chaudhary
